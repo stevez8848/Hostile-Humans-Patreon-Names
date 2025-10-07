@@ -6,6 +6,7 @@ This project targets **Minecraft 1.18.2** on the Forge platform and now uses a *
 
 1. **Install JDK 21**
    * The Gradle build is configured to use a Java 21 toolchain. Install a JDK 21 distribution (e.g., Eclipse Temurin, Microsoft Build of OpenJDK, Adoptium) and make sure `java -version` reports 21.x.
+   * ForgeGradle still compiles the mod against Java 17 bytecode. The build now enables Gradle's toolchain auto-download feature, so the required Java 17 runtime will be fetched automatically during the first build. You no longer need to install JDK 17 manually.
 2. **Install Git** (if you plan to clone the repository rather than download a ZIP).
 3. **(Optional) Install a Gradle wrapper-compatible shell**
    * On Windows you can use PowerShell or Command Prompt.
